@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SRM BFHL Challenge</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>SRM Full Stack Engineering Challenge</h1>
+        <p class="subtitle">POST /bfhl tester and visualizer</p>
+
+        <label for="apiBaseUrl">API Base URL</label>
+        <input id="apiBaseUrl" type="text" placeholder="https://your-api-domain.com" />
+
+        <label for="nodesInput">Node List (JSON array)</label>
+        <textarea id="nodesInput" rows="8">["A->B","A->C","B->D","C->E","E->F","X->Y","Y->Z","Z->X","P->Q","Q->R","G->H","G->H","G->I","hello","1->2","A->"]</textarea>
+
+        <button id="submitBtn" type="button">Submit</button>
+        <p id="status" class="status"></p>
+      </section>
+
+      <section class="card">
+        <h2>Response</h2>
+        <pre id="responseOutput" class="output">Submit a request to see API response.</pre>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
